@@ -1,0 +1,44 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "lmstudio": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "LM Studio (local)",
+      "options": {
+        "baseURL": "http://localhost:1234/v1"
+      },
+      "models": {
+        "qwen/qwen3.6-35b-a3b": {
+          "name": "Qwen 3.6 35B A3B"
+        },
+        "qwen3.6-27b-mtp@q6_k": {
+          "name": "Qwen 3.6 27B MTP"
+        },
+        "qwen/qwen3.6-27b": {
+          "name": "Qwen 3.6 27B"
+        },
+        "zai-org/glm-4.7-flash": {
+          "name": "GLM-4.7 Flash"
+        },
+        "openai/gpt-oss-20b": {
+          "name": "GPT OSS 20B"
+        },
+        "google/gemma-4-26b-a4b": {
+          "name": "Gemma 4 26B A4B"
+        }
+      }
+    },
+    "qwendocker": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Qwen Docker (local)",
+      "options": {
+        "baseURL": "http://192.168.4.109:8080/v1"
+      },
+      "models": {
+        "qwen3.6-27b-dense": {
+          "name": "Qwen3.6 27B Dense (docker)"
+        }
+      }
+    }
+  }
+}
